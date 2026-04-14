@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\ProcessRunner\bin\Debug\net10.0\ProcessRunner.exe
+C:\Users\User\source\repos\ProcessRunner\bin\Debug\net10.0\ProcessRunner.deps.json
+C:\Users\User\source\repos\ProcessRunner\bin\Debug\net10.0\ProcessRunner.runtimeconfig.json
+C:\Users\User\source\repos\ProcessRunner\bin\Debug\net10.0\ProcessRunner.dll
+C:\Users\User\source\repos\ProcessRunner\bin\Debug\net10.0\ProcessRunner.pdb
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.AssemblyInfo.cs
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.dll
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\refint\ProcessRunner.dll
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.pdb
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ProcessRunner.genruntimeconfig.cache
+C:\Users\User\source\repos\ProcessRunner\obj\Debug\net10.0\ref\ProcessRunner.dll

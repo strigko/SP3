@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../WorkerProcess/WorkerProcess.csproj" />
+  <Project Path="ProcessRunner.csproj" />
+</Solution>

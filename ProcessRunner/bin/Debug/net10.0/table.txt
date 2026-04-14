@@ -1,0 +1,7 @@
+h:x
+e:y
+l:z
+o:a
+w:b
+r:c
+d:d
